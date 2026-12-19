@@ -1213,7 +1213,8 @@ Phases 1–3 are the minimum useful release: a real server in real gopherspace.
 5. No encryption, no Gopher+, no executable content in v1.
 6. The Mac-style web client is the flagship; the terminal client ships first
    because it is simpler and proves the protocol package.
-7. All artwork and fonts are original or openly licensed.
+7. All artwork and fonts are original or openly licensed. The project itself
+   is MIT licensed.
 8. Retro feel, modern function: no artificial slowness anywhere.
 9. Visual language: phosphor green on a dark graph-paper ground, monospaced
    type, rounded shapes. Dark by default, with a light theme. Intentionally
@@ -1225,7 +1226,7 @@ Phases 1–3 are the minimum useful release: a real server in real gopherspace.
 
 ## 12. Open questions
 
-1. **License.** MIT is the simple default. Confirm.
+1. ~~License.~~ Decided: MIT (see `LICENSE`).
 2. **Font.** Pick one openly licensed monospaced family (candidates: JetBrains
    Mono, IBM Plex Mono) and verify its license permits redistribution.
 3. **Naming check.** 1993-era University of Minnesota documentation described

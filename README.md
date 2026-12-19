@@ -37,6 +37,6 @@ yet.
 
 ## License
 
-Not yet chosen. Until a license file is added, all rights are reserved.
+[MIT](LICENSE)
 
 Not affiliated with the University of Minnesota.

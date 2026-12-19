@@ -59,7 +59,8 @@ Phase 0 — Scaffold
 - .nvmrc pinned to the current Node LTS (check what it is; do not guess).
 - Root scripts: test, lint, dev:server.
 - GitHub Actions workflow that runs the tests.
-- MIT LICENSE placeholder (I will confirm the license).
+- The MIT LICENSE file is already in the repository root. Leave it as it is and
+  set "license": "MIT" in each package.json.
 
 Phase 1 — packages/protocol
 - Item type table and helpers.
