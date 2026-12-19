@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Gopherpup web client mockup: dark desktop with a menu bar and three overlapping windows showing Gopher menus and a text document">
+<rect width="1200" height="760" fill="#0a0f0c"/>
+<path d="M0 0V760" stroke="#263f30"/>
+<path d="M30 0V760" stroke="#16241c"/>
+<path d="M60 0V760" stroke="#16241c"/>
+<path d="M90 0V760" stroke="#16241c"/>
+<path d="M120 0V760" stroke="#16241c"/>
+<path d="M150 0V760" stroke="#263f30"/>
+<path d="M180 0V760" stroke="#16241c"/>
+<path d="M210 0V760" stroke="#16241c"/>
+<path d="M240 0V760" stroke="#16241c"/>
+<path d="M270 0V760" stroke="#16241c"/>
+<path d="M300 0V760" stroke="#263f30"/>
+<path d="M330 0V760" stroke="#16241c"/>
+<path d="M360 0V760" stroke="#16241c"/>
+<path d="M390 0V760" stroke="#16241c"/>
+<path d="M420 0V760" stroke="#16241c"/>
+<path d="M450 0V760" stroke="#263f30"/>
+<path d="M480 0V760" stroke="#16241c"/>
+<path d="M510 0V760" stroke="#16241c"/>
+<path d="M540 0V760" stroke="#16241c"/>
+<path d="M570 0V760" stroke="#16241c"/>
+<path d="M600 0V760" stroke="#263f30"/>
+<path d="M630 0V760" stroke="#16241c"/>
+<path d="M660 0V760" stroke="#16241c"/>
+<path d="M690 0V760" stroke="#16241c"/>
+<path d="M720 0V760" stroke="#16241c"/>
+<path d="M750 0V760" stroke="#263f30"/>
+<path d="M780 0V760" stroke="#16241c"/>
+<path d="M810 0V760" stroke="#16241c"/>
+<path d="M840 0V760" stroke="#16241c"/>
+<path d="M870 0V760" stroke="#16241c"/>
+<path d="M900 0V760" stroke="#263f30"/>
+<path d="M930 0V760" stroke="#16241c"/>
+<path d="M960 0V760" stroke="#16241c"/>
+<path d="M990 0V760" stroke="#16241c"/>
+<path d="M1020 0V760" stroke="#16241c"/>
+<path d="M1050 0V760" stroke="#263f30"/>
+<path d="M1080 0V760" stroke="#16241c"/>
+<path d="M1110 0V760" stroke="#16241c"/>
+<path d="M1140 0V760" stroke="#16241c"/>
+<path d="M1170 0V760" stroke="#16241c"/>
+<path d="M1200 0V760" stroke="#263f30"/>
+<path d="M0 0H1200" stroke="#263f30"/>
+<path d="M0 30H1200" stroke="#16241c"/>
+<path d="M0 60H1200" stroke="#16241c"/>
+<path d="M0 90H1200" stroke="#16241c"/>
+<path d="M0 120H1200" stroke="#16241c"/>
+<path d="M0 150H1200" stroke="#263f30"/>
+<path d="M0 180H1200" stroke="#16241c"/>
+<path d="M0 210H1200" stroke="#16241c"/>
+<path d="M0 240H1200" stroke="#16241c"/>
+<path d="M0 270H1200" stroke="#16241c"/>
+<path d="M0 300H1200" stroke="#263f30"/>
+<path d="M0 330H1200" stroke="#16241c"/>
+<path d="M0 360H1200" stroke="#16241c"/>
+<path d="M0 390H1200" stroke="#16241c"/>
+<path d="M0 420H1200" stroke="#16241c"/>
+<path d="M0 450H1200" stroke="#263f30"/>
+<path d="M0 480H1200" stroke="#16241c"/>
+<path d="M0 510H1200" stroke="#16241c"/>
+<path d="M0 540H1200" stroke="#16241c"/>
+<path d="M0 570H1200" stroke="#16241c"/>
+<path d="M0 600H1200" stroke="#263f30"/>
+<path d="M0 630H1200" stroke="#16241c"/>
+<path d="M0 660H1200" stroke="#16241c"/>
+<path d="M0 690H1200" stroke="#16241c"/>
+<path d="M0 720H1200" stroke="#16241c"/>
+<path d="M0 750H1200" stroke="#263f30"/>
+<rect width="1200" height="36" fill="#0a0f0c"/><path d="M0 36h1200" stroke="#24382c"/>
+<path d="M18 26V18.0a8.0 8.0 0 0 1 16 0V26z" fill="#6ef3a5"/>
+<text x="52" y="23" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#eaf3ec">File</text>
+<text x="110" y="23" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#eaf3ec">Edit</text>
+<text x="168" y="23" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#eaf3ec">Gopher</text>
+<text x="242" y="23" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#eaf3ec">Setup</text>
+<text x="308" y="23" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#eaf3ec">Recent</text>
+<text x="1182" y="23" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" fill="#8aa093" text-anchor="end">gopherpup</text>
+<g><rect x="48" y="72" width="560" height="330" rx="12" fill="#0f1712" stroke="#24382c" stroke-width="1.5"/>
+<path d="M48 102h560" stroke="#24382c"/>
+<circle cx="65" cy="87" r="5" fill="none" stroke="#8aa093"/>
+<text x="328.0" y="92" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#8aa093" text-anchor="middle">Home Gopher Server</text>
+<path d="M66 116h8l4 4v12h-12z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/><path d="M69 124h6M69 127h6" stroke="#eaf3ec" stroke-width="1.2"/>
+<text x="94" y="130" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">About This Gopher</text>
+<path d="M64 147h6l2 2h8v10h-16z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="94" y="158" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">How to Run Your Own Mother Gopher</text>
+<circle cx="71" cy="179" r="5" fill="none" stroke="#eaf3ec" stroke-width="1.5"/><path d="M75 183l5 5" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="94" y="186" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">Search This Server</text>
+<path d="M64 203h6l2 2h8v10h-16z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="94" y="214" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">University of Minnesota (the original Mother Gopher)</text>
+<rect x="56" y="223" width="544" height="28" rx="14" fill="#6ef3a5"/>
+<path d="M64 231h6l2 2h8v10h-16z" fill="none" stroke="#0a0f0c" stroke-width="1.5"/>
+<text x="94" y="242" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#0a0f0c">Other Gopher Servers</text>
+<circle cx="71" cy="263" r="5" fill="none" stroke="#eaf3ec" stroke-width="1.5"/><path d="M75 267l5 5" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="94" y="270" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">Search Gopherspace (Veronica-2)</text>
+<path d="M64 287h6l2 2h8v10h-16z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="94" y="298" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">Reading Room</text>
+<path d="M64 315h6l2 2h8v10h-16z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="94" y="326" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">Fun and Games</text>
+<path d="M48 376h560" stroke="#24382c"/>
+<text x="60" y="393" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="11" fill="#8aa093">gopher.mothergopher.com : 70  ·  8 items</text></g>
+<rect x="690" y="96" width="462" height="300" rx="12" fill="#0f1712" stroke="#24382c" stroke-width="1.5"/><path d="M690 126h462" stroke="#24382c"/>
+<circle cx="707" cy="111" r="5" fill="none" stroke="#8aa093"/><text x="921.0" y="116" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#8aa093" text-anchor="middle">About This Gopher</text>
+<text x="708" y="150" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">ABOUT THIS GOPHER</text>
+<text x="708" y="168" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec"></text>
+<text x="708" y="186" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">This is a Mother Gopher server. It speaks the</text>
+<text x="708" y="204" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">Internet Gopher protocol on port 70, the way</text>
+<text x="708" y="222" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">servers did in 1991.</text>
+<text x="708" y="240" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec"></text>
+<text x="708" y="258" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">Everything here is a list or a plain text</text>
+<text x="708" y="276" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">file. Pick an item. Another list arrives</text>
+<text x="708" y="294" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">from a machine somewhere else.</text>
+<text x="708" y="312" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec"></text>
+<text x="708" y="330" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">Want your own? See the folder named</text>
+<text x="708" y="348" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#eaf3ec">How to Run Your Own Mother Gopher.</text>
+<path d="M690 370h462" stroke="#24382c"/><text x="702" y="387" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="11" fill="#8aa093">gopher.mothergopher.com : 70  ·  /about.txt  ·  412 bytes</text>
+<g><rect x="330" y="380" width="600" height="300" rx="12" fill="#0f1712" stroke="#6ef3a5" stroke-width="1.5"/>
+<path d="M330 410h600" stroke="#24382c"/>
+<circle cx="347" cy="395" r="5" fill="none" stroke="#8aa093"/>
+<text x="630.0" y="400" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#eaf3ec" text-anchor="middle">Other Gopher Servers</text>
+<rect x="338" y="419" width="584" height="28" rx="14" fill="#6ef3a5"/>
+<path d="M346 427h6l2 2h8v10h-16z" fill="none" stroke="#0a0f0c" stroke-width="1.5"/>
+<text x="376" y="438" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#0a0f0c">Floodgap Systems</text>
+<path d="M346 455h6l2 2h8v10h-16z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="376" y="466" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">SDF Public Access UNIX System</text>
+<path d="M346 483h6l2 2h8v10h-16z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="376" y="494" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">Quux.org Gopher Archive</text>
+<path d="M346 511h6l2 2h8v10h-16z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="376" y="522" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">All the Gopher Servers We Know About</text>
+<circle cx="353" cy="543" r="5" fill="none" stroke="#eaf3ec" stroke-width="1.5"/><path d="M357 547l5 5" stroke="#eaf3ec" stroke-width="1.5"/>
+<text x="376" y="550" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">Search Titles in Gopherspace</text>
+<path d="M348 564h8l4 4v12h-12z" fill="none" stroke="#eaf3ec" stroke-width="1.5"/><path d="M351 572h6M351 575h6" stroke="#eaf3ec" stroke-width="1.2"/>
+<text x="376" y="578" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14" fill="#eaf3ec">How to Get Your Server Listed</text>
+<path d="M330 654h600" stroke="#24382c"/>
+<text x="342" y="671" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="11" fill="#8aa093">gopher.mothergopher.com : 70  ·  6 items  ·  received in 38 ms</text></g>
+<text x="48" y="738" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="11" fill="#8aa093">Design mockup — not a screenshot. Each menu opens in its own window; every window shows the host it came from.</text>
+</svg>

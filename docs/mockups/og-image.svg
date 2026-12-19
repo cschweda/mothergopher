@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Mother Gopher and Gopherpup: a Gopher server and clients for the internet before the web">
+<rect width="1200" height="630" fill="#0a0f0c"/>
+<path d="M0 0V630" stroke="#263f30"/>
+<path d="M30 0V630" stroke="#16241c"/>
+<path d="M60 0V630" stroke="#16241c"/>
+<path d="M90 0V630" stroke="#16241c"/>
+<path d="M120 0V630" stroke="#16241c"/>
+<path d="M150 0V630" stroke="#263f30"/>
+<path d="M180 0V630" stroke="#16241c"/>
+<path d="M210 0V630" stroke="#16241c"/>
+<path d="M240 0V630" stroke="#16241c"/>
+<path d="M270 0V630" stroke="#16241c"/>
+<path d="M300 0V630" stroke="#263f30"/>
+<path d="M330 0V630" stroke="#16241c"/>
+<path d="M360 0V630" stroke="#16241c"/>
+<path d="M390 0V630" stroke="#16241c"/>
+<path d="M420 0V630" stroke="#16241c"/>
+<path d="M450 0V630" stroke="#263f30"/>
+<path d="M480 0V630" stroke="#16241c"/>
+<path d="M510 0V630" stroke="#16241c"/>
+<path d="M540 0V630" stroke="#16241c"/>
+<path d="M570 0V630" stroke="#16241c"/>
+<path d="M600 0V630" stroke="#263f30"/>
+<path d="M630 0V630" stroke="#16241c"/>
+<path d="M660 0V630" stroke="#16241c"/>
+<path d="M690 0V630" stroke="#16241c"/>
+<path d="M720 0V630" stroke="#16241c"/>
+<path d="M750 0V630" stroke="#263f30"/>
+<path d="M780 0V630" stroke="#16241c"/>
+<path d="M810 0V630" stroke="#16241c"/>
+<path d="M840 0V630" stroke="#16241c"/>
+<path d="M870 0V630" stroke="#16241c"/>
+<path d="M900 0V630" stroke="#263f30"/>
+<path d="M930 0V630" stroke="#16241c"/>
+<path d="M960 0V630" stroke="#16241c"/>
+<path d="M990 0V630" stroke="#16241c"/>
+<path d="M1020 0V630" stroke="#16241c"/>
+<path d="M1050 0V630" stroke="#263f30"/>
+<path d="M1080 0V630" stroke="#16241c"/>
+<path d="M1110 0V630" stroke="#16241c"/>
+<path d="M1140 0V630" stroke="#16241c"/>
+<path d="M1170 0V630" stroke="#16241c"/>
+<path d="M1200 0V630" stroke="#263f30"/>
+<path d="M0 0H1200" stroke="#263f30"/>
+<path d="M0 30H1200" stroke="#16241c"/>
+<path d="M0 60H1200" stroke="#16241c"/>
+<path d="M0 90H1200" stroke="#16241c"/>
+<path d="M0 120H1200" stroke="#16241c"/>
+<path d="M0 150H1200" stroke="#263f30"/>
+<path d="M0 180H1200" stroke="#16241c"/>
+<path d="M0 210H1200" stroke="#16241c"/>
+<path d="M0 240H1200" stroke="#16241c"/>
+<path d="M0 270H1200" stroke="#16241c"/>
+<path d="M0 300H1200" stroke="#263f30"/>
+<path d="M0 330H1200" stroke="#16241c"/>
+<path d="M0 360H1200" stroke="#16241c"/>
+<path d="M0 390H1200" stroke="#16241c"/>
+<path d="M0 420H1200" stroke="#16241c"/>
+<path d="M0 450H1200" stroke="#263f30"/>
+<path d="M0 480H1200" stroke="#16241c"/>
+<path d="M0 510H1200" stroke="#16241c"/>
+<path d="M0 540H1200" stroke="#16241c"/>
+<path d="M0 570H1200" stroke="#16241c"/>
+<path d="M0 600H1200" stroke="#263f30"/>
+<path d="M0 630H1200" stroke="#16241c"/>
+<text x="60" y="96" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="17" letter-spacing="2" fill="#6ef3a5">RFC 1436  /  PORT 70  /  SINCE 1991</text>
+<text x="56" y="286" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="76" font-weight="700" letter-spacing="-2" fill="#eaf3ec">mothergopher</text>
+<text x="60" y="346" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="40" font-weight="700" letter-spacing="-1" fill="#6ef3a5">+ gopherpup</text>
+<text x="60" y="426" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="21" fill="#eaf3ec">A Gopher server and clients for the</text>
+<text x="60" y="456" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="21" fill="#eaf3ec">internet before the web.</text>
+<text x="60" y="552" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="17" fill="#8aa093">gopher://gopher.mothergopher.com</text>
+<g fill="none" stroke="#6ef3a5" stroke-width="10" stroke-linecap="round">
+<path d="M750 270V480"/>
+<path d="M750 300a60 60 0 0 0 60 60H1020a60 60 0 0 1 60 60V480"/>
+<path d="M930 360V420"/>
+</g>
+<path d="M675 270V195.0a75.0 75.0 0 0 1 150 0V270z" fill="#6ef3a5"/>
+<path d="M726 270V246.0a24.0 24.0 0 0 1 48 0V270z" fill="#0a0f0c"/>
+<path d="M726 528V504.0a24.0 24.0 0 0 1 48 0V528z" fill="#eaf3ec"/>
+<text x="750" y="556" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="15" fill="#8aa093" text-anchor="middle">terminal</text>
+<path d="M906 468V444.0a24.0 24.0 0 0 1 48 0V468z" fill="#eaf3ec"/>
+<text x="930" y="496" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="15" fill="#8aa093" text-anchor="middle">web</text>
+<path d="M1056 528V504.0a24.0 24.0 0 0 1 48 0V528z" fill="#eaf3ec"/>
+<text x="1080" y="556" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="15" fill="#8aa093" text-anchor="middle">yours</text>
+<text x="852" y="186" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="15" fill="#8aa093">the server</text>
+<text x="852" y="210" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="15" fill="#8aa093">one burrow, many pups</text>
+</svg>

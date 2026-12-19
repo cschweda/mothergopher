@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mother Gopher — a Gopher server and clients for the internet before the web</title>
+<meta name="description" content="Mother Gopher is an open-source Gopher server you can run yourself, with Gopherpup clients for the browser and the terminal. In development.">
+<meta name="theme-color" content="#0a0f0c">
+<link rel="canonical" href="https://mothergopher.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mothergopher.com/">
+<meta property="og:title" content="Mother Gopher + Gopherpup">
+<meta property="og:description" content="A Gopher server and clients for the internet before the web. Open source. In development.">
+<meta property="og:image" content="https://mothergopher.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mother Gopher and Gopherpup: a large green arch on dark graph paper with tunnels leading to three small arches.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0f0c'/%3E%3Cpath d='M6 27V16a10 10 0 0 1 20 0v11z' fill='%236ef3a5'/%3E%3Cpath d='M13 27v-4a3 3 0 0 1 6 0v4z' fill='%230a0f0c'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --ground: #0a0f0c; --panel: #0f1712; --grid-minor: #16241c; --grid-major: #263f30;
+    --rule: #24382c; --ink: #eaf3ec; --dim: #8aa093; --phosphor: #6ef3a5; --on-phosphor: #0a0f0c;
+    --mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  }
+  [data-theme="light"] {
+    --ground: #f4f7f2; --panel: #ffffff; --grid-minor: #e3ebe2; --grid-major: #cddbcd;
+    --rule: #c3d2c5; --ink: #0e1a13; --dim: #4a5e52; --phosphor: #0b7a43; --on-phosphor: #ffffff;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: var(--ink); background-color: var(--ground);
+    font-family: var(--mono); font-size: 1rem; line-height: 1.6;
+    background-image:
+      linear-gradient(var(--grid-major) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+      linear-gradient(var(--grid-minor) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-minor) 1px, transparent 1px);
+    background-size: 150px 150px, 150px 150px, 30px 30px, 30px 30px;
+  }
+  a { color: var(--phosphor); text-underline-offset: 0.2em; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--phosphor); outline-offset: 3px; border-radius: 4px; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--phosphor); color: var(--on-phosphor); padding: 0.5rem 1rem; border-radius: 0 0 12px 0; font-weight: 700; }
+  .skip:focus { left: 0; z-index: 10; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; }
+  .brand { display: flex; align-items: center; gap: 0.75rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+  .brand svg { width: 28px; height: 28px; flex: none; }
+  .toggle {
+    font: inherit; font-size: 0.875rem; color: var(--ink); background: var(--panel);
+    border: 1.5px solid var(--rule); border-radius: 999px; padding: 0.4rem 1rem; cursor: pointer;
+  }
+  .toggle:hover { border-color: var(--phosphor); }
+
+  .hero { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3rem; align-items: center; padding: 3rem 0 4rem; }
+  .eyebrow { color: var(--phosphor); letter-spacing: 0.12em; font-size: 0.875rem; margin: 0 0 1.5rem; }
+  h1 { font-size: clamp(2.4rem, 7vw, 4.6rem); line-height: 1; letter-spacing: -0.04em; margin: 0; }
+  .plus { display: block; color: var(--phosphor); font-size: 0.52em; letter-spacing: -0.02em; margin-top: 0.5rem; }
+  .lede { font-size: 1.25rem; max-width: 34ch; margin: 2rem 0 0; }
+  .status {
+    display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 2rem;
+    border: 1.5px solid var(--phosphor); border-radius: 999px; padding: 0.5rem 1.1rem;
+    background: var(--panel); font-weight: 700;
+  }
+  .status .dot { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--phosphor); }
+  .status .note { font-weight: 400; color: var(--dim); }
+  .art svg { width: 100%; height: auto; display: block; }
+
+  section { padding: 3rem 0; border-top: 1.5px solid var(--rule); }
+  h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 1.5rem; }
+  h2 small { display: block; font-size: 0.875rem; font-weight: 400; color: var(--phosphor); letter-spacing: 0.12em; margin-bottom: 0.5rem; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; list-style: none; padding: 0; margin: 0; }
+  .card { background: var(--panel); border: 1.5px solid var(--rule); border-radius: 12px; padding: 1.5rem; }
+  .card h3 { margin: 0.9rem 0 0.5rem; font-size: 1.1rem; }
+  .card p { margin: 0; color: var(--dim); }
+  .card svg { width: 36px; height: 36px; display: block; }
+  .card code { color: var(--ink); }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+  .two p { margin: 0 0 1rem; max-width: 46ch; }
+  .window { background: var(--panel); border: 1.5px solid var(--phosphor); border-radius: 12px; overflow: hidden; }
+  .window .title { display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem 0.9rem; border-bottom: 1.5px solid var(--rule); font-weight: 700; font-size: 0.875rem; }
+  .window .title::before { content: ""; width: 10px; height: 10px; border: 1.5px solid var(--dim); border-radius: 50%; }
+  .window ol { list-style: none; margin: 0; padding: 0.6rem; }
+  .window li { display: flex; align-items: center; gap: 0.75rem; padding: 0.3rem 0.75rem; border-radius: 999px; font-size: 0.95rem; }
+  .window li svg { width: 18px; height: 18px; flex: none; }
+  .window li.sel { background: var(--phosphor); color: var(--on-phosphor); font-weight: 700; }
+  .window .foot { border-top: 1.5px solid var(--rule); padding: 0.45rem 0.9rem; font-size: 0.8rem; color: var(--dim); }
+  figure { margin: 0; }
+  figcaption { color: var(--dim); font-size: 0.875rem; margin-top: 0.75rem; }
+
+  footer { border-top: 1.5px solid var(--rule); padding: 2rem 0 3rem; color: var(--dim); font-size: 0.875rem; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; }
+
+  @media (max-width: 52rem) {
+    .hero, .two { grid-template-columns: 1fr; gap: 2rem; }
+    .cards { grid-template-columns: 1fr; }
+    .art { max-width: 22rem; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="/" aria-label="Mother Gopher home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 30V16a13 13 0 0 1 26 0v14z" fill="var(--phosphor)"/><path d="M12 30v-5a4 4 0 0 1 8 0v5z" fill="var(--ground)"/></svg>
+      mothergopher
+    </a>
+    <button class="toggle" type="button" id="theme" aria-pressed="false">Light mode</button>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">RFC 1436 / PORT 70 / SINCE 1991</p>
+        <h1>mothergopher <span class="plus">+ gopherpup</span></h1>
+        <p class="lede">A Gopher server and clients for the internet before the web.</p>
+        <p class="status" role="status"><span class="dot" aria-hidden="true"></span><span>In development</span><span class="note">Nothing to install yet</span></p>
+      </div>
+      <div class="art">
+        <svg viewBox="0 0 480 480" role="img" aria-label="Diagram: one large arch, the server, with tunnels leading to three small arches labeled terminal, web and yours.">
+          <g fill="none" stroke="var(--phosphor)" stroke-width="10" stroke-linecap="round">
+            <path d="M120 190V400"/>
+            <path d="M120 220a60 60 0 0 0 60 60H360a60 60 0 0 1 60 60V400"/>
+            <path d="M270 280V340"/>
+          </g>
+          <path d="M45 190V115a75 75 0 0 1 150 0V190z" fill="var(--phosphor)"/>
+          <path d="M96 190V166a24 24 0 0 1 48 0V190z" fill="var(--ground)"/>
+          <g fill="var(--ink)">
+            <path d="M96 448V424a24 24 0 0 1 48 0V448z"/>
+            <path d="M246 388V364a24 24 0 0 1 48 0V388z"/>
+            <path d="M396 448V424a24 24 0 0 1 48 0V448z"/>
+          </g>
+          <g fill="var(--dim)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" text-anchor="middle">
+            <text x="120" y="474">terminal</text><text x="270" y="414">web</text><text x="420" y="474">yours</text>
+          </g>
+          <text x="216" y="110" fill="var(--dim)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15">the server</text>
+          <text x="216" y="134" fill="var(--dim)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15">one burrow, many pups</text>
+        </svg>
+      </div>
+    </div>
+
+    <section aria-labelledby="what">
+      <h2 id="what"><small>THE PROJECT</small>Three parts, one burrow</h2>
+      <ul class="cards">
+        <li class="card">
+          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 34V18a14 14 0 0 1 28 0v16z" fill="var(--phosphor)"/><path d="M14 34v-6a4 4 0 0 1 8 0v6z" fill="var(--panel)"/></svg>
+          <h3>Mother Gopher</h3>
+          <p>The server. It speaks the original Gopher protocol on port 70 and serves a plain folder of files as menus. Written from scratch, with no dependencies.</p>
+        </li>
+        <li class="card">
+          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M11 34V25a7 7 0 0 1 14 0v9z" fill="var(--phosphor)"/></svg>
+          <h3>Gopherpup</h3>
+          <p>The clients. One runs in your browser, with a window for every menu. One runs in your terminal, with a numbered list and an arrow.</p>
+        </li>
+        <li class="card">
+          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 34v-7a5 5 0 0 1 10 0v7zM13 34v-7a5 5 0 0 1 10 0v7zM23 34v-7a5 5 0 0 1 10 0v7z" fill="none" stroke="var(--phosphor)" stroke-width="2"/></svg>
+          <h3>Run your own</h3>
+          <p>A guide for putting your own server online with one <code>docker compose up</code>, on a small cloud server. More burrows, more gopherspace.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="why">
+      <div class="two">
+        <div>
+          <h2 id="why"><small>WHAT WAS GOPHER?</small>Lists, all the way down</h2>
+          <p>Gopher came out of the University of Minnesota in 1991, a little before the web took over. There were no pages and no layout. You saw a list, picked an item, and another list arrived from a computer somewhere else.</p>
+          <p>It was plain, and at the time it was thrilling. Gopher never fully went away: a few hundred servers still answer today.</p>
+          <p>Mother Gopher keeps that feel and drops the waiting. Same lists, same protocol, modern speed.</p>
+        </div>
+        <figure>
+          <div class="window">
+            <div class="title">Home Gopher Server</div>
+            <ol>
+              <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 1h7l4 4v12H4z M7 9h5 M7 12h5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>About This Gopher</li>
+              <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h6l2 2h8v10H1z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>How to Run Your Own Mother Gopher</li>
+              <li><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11.5 11.5l5 5" stroke="currentColor" stroke-width="1.5"/></svg>Search This Server</li>
+              <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h6l2 2h8v10H1z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>University of Minnesota</li>
+              <li class="sel"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h6l2 2h8v10H1z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Other Gopher Servers</li>
+              <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h6l2 2h8v10H1z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Reading Room</li>
+            </ol>
+            <div class="foot">6 items · received in 38 ms</div>
+          </div>
+          <figcaption>A design mockup of the Gopherpup web client. Not working software yet.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="next">
+      <h2 id="next"><small>WHERE THINGS STAND</small>What comes next</h2>
+      <ul class="cards">
+        <li class="card"><h3 style="margin-top:0">1. The server</h3><p>Protocol library and server first, then a public Mother Gopher that anyone's Gopher client can reach.</p></li>
+        <li class="card"><h3 style="margin-top:0">2. The clients</h3><p>The terminal Gopherpup, then the browser one. Both keyboard-friendly and built to work with screen readers.</p></li>
+        <li class="card"><h3 style="margin-top:0">3. The guide</h3><p>Documentation for running your own, tested by someone who has never set up a Gopher server.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>Mother Gopher and Gopherpup are an open-source project by <a href="https://github.com/cschweda">Christopher Schweda</a>.</span>
+    <span>Not affiliated with the University of Minnesota.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme');
+  function apply(t) {
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'dark' ? 'Light mode' : 'Dark mode';
+    btn.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#0a0f0c' : '#f4f7f2');
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('mg-theme'); } catch (e) {}
+  apply(saved === 'light' ? 'light' : 'dark');
+  btn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('mg-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
