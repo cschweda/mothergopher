@@ -1,6 +1,6 @@
 # Mother Gopher / Gopherpup — Design Document
 
-**Status:** Draft 10 · 18 November 2026
+**Status:** Draft 11 · 19 December 2026
 **Author:** Christopher Schweda
 **Repo:** `cschweda/mothergopher` (monorepo)
 **Domains:** `mothergopher.com` (project page), `gopher.mothergopher.com` (Gopher
@@ -416,7 +416,8 @@ optional.
 
 Both clients use `packages/protocol` for parsing and share these features:
 
-- A configurable **home server** (default: the public Mother Gopher).
+- A configurable **home server** (default: the project's public server,
+  `gopher.mothergopher.com`).
 - **Bookmarks** and a **Recent** list.
 - "Open Another Gopher…" to connect to any host and port.
 - Visible connection status and the host/port of every menu.

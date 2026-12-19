@@ -1,7 +1,8 @@
 # Mother Gopher — Kickoff Prompt for Claude Code
 
-Paste everything in the block below into Claude Code from the root of an empty
-`mothergopher` repository, with `docs/mothergopher-design.md` and `docs/mockups/` already in place.
+Paste everything in the block below into Claude Code from the root of the
+`cschweda/mothergopher` repository. The repository already holds this prompt,
+the design document, the mockups, the teaser page, a README and the MIT license.
 
 ````text
 You are building "Mother Gopher", a from-scratch Gopher (RFC 1436) server, and
@@ -14,6 +15,11 @@ source of truth. If anything in this prompt conflicts with it, stop and ask me.
 
 I am an experienced web developer. I work on Ubuntu, WSL2 and macOS. I use
 pnpm. I will deploy to an existing DigitalOcean droplet with Docker Compose.
+
+The repository is not empty. It already contains README.md, LICENSE, .gitignore,
+docs/ (design doc, this prompt, mockups) and apps/teaser/ (the live project
+page). Do not move, rewrite or delete any of those. You may add to README.md
+and .gitignore.
 </context>
 
 <north_star>
@@ -23,16 +29,16 @@ from there. Barebones, list-driven, and always aware of the remote machine.
 When a choice is unclear, pick whatever is closest to how Gopher felt in 1992.
 Retro feel, not retro function: never add artificial slowness. The visual
 language is phosphor green on dark graph paper, monospaced type, rounded shapes
-(design doc section 2.1 to 2.3, with
-mockups in docs/mockups/).
+(design doc sections 2.1 to 2.3, with mockups in docs/mockups/).
 </north_star>
 
 <hard_rules>
-1. packages/protocol, packages/server and packages/cli have ZERO dependencies,
+1. packages/protocol, packages/server, packages/cli and packages/registry have
+   ZERO dependencies,
    runtime or dev. Node built-ins only (node:net, node:fs, node:path,
    node:readline, node:test). If you believe you need a package, stop and ask.
 2. ES modules, plain JavaScript with JSDoc types. No TypeScript build step in
-   those three packages.
+   those four packages.
 3. Real RFC 1436 over real TCP. Never invent a JSON API in place of the
    protocol. The web gateway relays bytes only.
 4. Security requirements in design doc section 5.6 and the gateway rules in 6.2
@@ -46,6 +52,8 @@ mockups in docs/mockups/).
    (fresh server, and Forge/existing nginx) per design doc section 7.
 8. Do not add features that are listed as non-goals.
 9. Nothing phones home. The server never contacts another machine on its own.
+10. Git: write plain commit messages. Do not add a Claude co-author line or
+    any session trailer to commits.
 </hard_rules>
 
 <scope_for_this_session>
@@ -53,9 +61,11 @@ Do Phases 0, 1 and 2 only. Stop after Phase 2 and report.
 
 Phase 0 — Scaffold
 - pnpm workspace with packages/protocol, packages/server, packages/cli,
-  apps/web, apps/site, content/, docker/, docs/.
-- Only protocol and server get real code this session; create the other
-  directories with a one-line README each.
+  packages/registry, apps/web and apps/site, plus content/, registry/ and
+  docker/, matching the layout in design doc section 4.
+- Only protocol and server get real code this session; create the other new
+  directories with a one-line README each. apps/teaser already exists and is
+  not a workspace package: leave it alone.
 - .nvmrc pinned to the current Node LTS (check what it is; do not guess).
 - Root scripts: test, lint, dev:server.
 - GitHub Actions workflow that runs the tests.
@@ -73,6 +83,8 @@ Phase 2 — packages/server
 - Everything in design doc section 5: protocol behavior, item types, content
   model, built-in search, configuration, security, logging, retro banner.
 - Refuse to start without MG_HOST and explain why in the error.
+- IPv6 (design doc open question 5) is undecided. For now, listen on both
+  IPv4 and IPv6 when the host supports it, and say so in docs/decisions.md.
 - Integration tests over real sockets on a random port.
 - Hostile-input suite: path traversal, oversized selectors, NUL bytes, HTTP and
   TLS openers, silent connections, connection floods.
